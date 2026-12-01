@@ -13,33 +13,43 @@ University of Ferrara, Italy
 
 filippo.poltronieri@unife.it
 
-### Timetable
-
-| Day          | Start | End   | Location           |
-| ------------ | ----- | ----- | ------------------ |
-| Sep 22, 2025 | 14:30 | 16:30 | INFO1, INFO2 (PST) |
-| Sep 24, 2025 | 16:30 | 18:30 | INFO1, INFO2 (PST) |
-| Sep 29, 2025 | 14:00 | 16:00 | INFO1, INFO2 (PST) |
-| Oct 01, 2025 | 16:30 | 18:30 | INFO1, INFO2 (PST) |
-
 ### Where to find what
 
-| Where                                                                                                                          | What                                  |
-| ------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------- |
-| [Course Catalogue](https://unife.coursecatalogue.cineca.it/insegnamenti/2025/51862/2016/9999/10431?coorte=2023&schemaid=12460) | Syllabus                              |
-| [GitHub](https://github.com/fglmtt/coding): `fglmtt/coding`                                                                    | Lecture notes and code                |
-| [Google Classroom](https://classroom.google.com/c/MjM0MTk2Mjc5MTla?cjc=6b3lgaho): `6b3lgaho`                                   | Communications and lecture recordings |
+| Where                                                                                                                                                        | What                                   |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------- |
+| [Course Catalogue](https://unife.coursecatalogue.cineca.it/corsi/2024/161/insegnamenti/2026/52680_193001_134353/2016/52680?annoOrdinamento=2016&coorte=2024) | Syllabus                               |
+| [Google Classroom](https://classroom.google.com/c/ODY0NTY5ODU2MjE1?cjc=zruarpz3)                                                                             | Communications, notes, and recordings  |
+| [Website](https://fglmtt.com/courses/coding)                                                                                                                 | Notes (easy to navigate)               |
+| [GitHub](https://github.com/fglmtt/coding)                                                                                                                   | Notes and code (best for contributing) |
+
+### Timetable
+
+Lectures will be delivered at the times below and recorded.
+
+| Date       | Start | End   | Location |
+| ---------- | ----- | ----- | -------- |
+| 21/09/2026 | 14:00 | 16:00 | INFO1    |
+| 22/09/2026 | 16:30 | 18:30 | INFO1    |
+| 28/09/2026 | 14:00 | 16:00 | INFO1    |
+| 29/09/2026 | 16:30 | 18:30 | INFO1    |
+| 05/10/2026 | 14:00 | 16:00 | INFO1    |
+| 06/10/2026 | 16:30 | 18:30 | INFO1    |
+
+Notes will be made available **before** the lectures.
+
+Recordings will be made available **after** the lectures.
 
 ### Lectures
 
-| #   | Title                                                                                                          |
-| --- | -------------------------------------------------------------------------------------------------------------- |
-| 1   | [Python: Basic stuff - Pt. 1](lectures/python-basic-stuff-pt1.md) and [Pt. 2](lectures/python-basic-stuff-pt2) |
-| 2   | [Python: Basic stuff - Lab](lectures/python-basic-stuff-lab.md)                                                |
-| 3   | [Python: Environments & Dependency Management](lectures/python-environments.md)                                |
-| 4   | [Python: Environments & Dependency Management - Lab](lectures/python-environments-lab.md)                      |
-| 5   | [Python: Advanced stuff](lectures/python-advanced-stuff.md)                                                    |
-| 6   | [Python: Advanced stuff - Lab](lectures/python-advanced-stuff-lab.md)                                          |
+| #   | Title                                                                                         | Lab          |
+| --- | --------------------------------------------------------------------------------------------- | ------------ |
+| 1   | [[python-basic-stuff-pt1\|Python: Basic stuff - Pt. 1]]                                       |              |
+| 2   | [[python-basic-stuff-pt2\|Python: Basic stuff - Pt. 2]]                                       |              |
+| 3   | [[python-basic-stuff-lab\|Python: Basic stuff - Lab]]                                         | $\checkmark$ |
+| 4   | [[python-environments\|Python: Environments & Dependency Management]]                         |              |
+| 5   | [[python-environments-lab\|Python: Environments & Dependency Management - Lab]]               | $\checkmark$ |
+| 6   | [[python-advanced-stuff\|Python: Advanced stuff]]                                             |              |
+| 7   | [[python-advanced-stuff-lab\|Python: Advanced stuff - Lab]]                                   | $\checkmark$ |
 
 ## AI-assisted coding
 
@@ -52,29 +62,37 @@ Via Machiavelli 30, 44121, Ferrara, Italy \
 Department of Mathematics and Computer Science \
 University of Ferrara, Italy
 
-mattia.fogli@unife.it
-
-### Timetable
-
-| Day          | Start | End   | Location           |
-| ------------ | ----- | ----- | ------------------ |
-| Oct 06, 2025 | 14:00 | 16:00 | INFO1, INFO2 (PST) |
-| Oct 07, 2025 | 14:00 | 16:00 | Aula 05 (PST)      |
-| Oct 13, 2025 | 14:00 | 16:00 | INFO1, INFO2 (PST) |
-| Oct 15, 2025 | 16:30 | 18:30 | INFO1, INFO2 (PST) |
+**Reception by appointment** $\rightarrow$ mattia.fogli@unife.it
 
 ### Where to find what
 
-| Where                                                                                                                          | What                                  |
-| ------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------- |
-| [Course Catalogue](https://unife.coursecatalogue.cineca.it/insegnamenti/2025/51862/2016/9999/10431?coorte=2023&schemaid=12460) | Syllabus                              |
-| [GitHub](https://github.com/fglmtt/coding): `fglmtt/coding`                                                                    | Lecture notes and code                |
-| [Google Classroom](https://classroom.google.com/c/MjM0MTk2Mjc5MTla?cjc=6b3lgaho): `6b3lgaho`                                   | Communications and lecture recordings |
+| Where                                                                                                                                                        | What                                   |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------- |
+| [Course Catalogue](https://unife.coursecatalogue.cineca.it/corsi/2024/161/insegnamenti/2026/52680_193001_134353/2016/52680?annoOrdinamento=2016&coorte=2024) | Syllabus                               |
+| [Google Classroom](https://classroom.google.com/c/ODY0NTY5ODU2MjE1?cjc=zruarpz3)                                                                             | Communications, notes, and recordings  |
+| [Website](https://fglmtt.com/courses/coding)                                                                                                                 | Notes (easy to navigate)               |
+| [GitHub](https://github.com/fglmtt/coding)                                                                                                                   | Notes and code (best for contributing) |
+
+### Timetable
+
+Lectures will be delivered at the times below and recorded.
+
+| Date       | Start | End   | Location         |
+| ---------- | ----- | ----- | ---------------- |
+| 04/12/2026 | 16:30 | 18:30 | Lab. info grande |
+| 10/12/2026 | 14:00 | 16:00 | INFO1            |
+| 14/12/2026 | 14:00 | 16:00 | INFO1            |
+| 15/12/2026 | 16:30 | 18:30 | INFO1            |
+
+Notes will be made available **before** the lectures.
+
+Recordings will be made available **after** the lectures.
 
 ### Lectures
 
-| #   | Title                                                                      |
-| --- | -------------------------------------------------------------------------- |
-| 7   | [Large language models for software engineering](lectures/llms-for-swe.md) |
-| 8   | [Prompt engineering](lectures/prompt-engineering.md)                       |
-| 9   | [GitHub Copilot](lectures/github-copilot.md)                               |
+| #   | Title                                                            | Lab |
+| --- | ---------------------------------------------------------------- | --- |
+| 1   | [[large-language-models\|Large language models]]                 |     |
+| 2   | [[llms-for-swe\|Large language models for software engineering]] |     |
+| 3   | [[prompt-engineering\|Prompt engineering]]                       |     |
+| 4   | [[github-copilot\|GitHub Copilot]]                               |     |
