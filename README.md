@@ -90,9 +90,6 @@ Recordings will be made available **after** the lectures.
 
 ### Lectures
 
-| #   | Title                                                            | Lab |
-| --- | ---------------------------------------------------------------- | --- |
-| 1   | [[large-language-models\|Large language models]]                 |     |
-| 2   | [[llms-for-swe\|Large language models for software engineering]] |     |
-| 3   | [[prompt-engineering\|Prompt engineering]]                       |     |
-| 4   | [[github-copilot\|GitHub Copilot]]                               |     |
+| #   | Title                                            | Lab |
+| --- | ------------------------------------------------ | --- |
+| 1   | [[large-language-models\|Large language models]] |     |
