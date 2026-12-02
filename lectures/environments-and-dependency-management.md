@@ -1,37 +1,36 @@
-# Python: Environments & Dependency Management
+# Environments and dependency management
 
-### Filippo Poltronieri <filippo.poltronieri@unife.it>
 ## Table of contents
 
-- [1. Introduction](#1-introduction)
-	- [1.1. The problem](#11-the-problem)
-	- [1.2. Virtual environments](#12-virtual-environments)
-	- [1.3. The Python packaging ecosystem](#13-the-python-packaging-ecosystem)
-	- [1.4. pip](#14-pip)
-- [2. The standard toolchain: venv and pip](#2-the-standard-toolchain-venv-and-pip)
-	- [2.1. Creating a virtual environment](#21-creating-a-virtual-environment)
-	- [2.2. Activating and deactivating](#22-activating-and-deactivating)
-	- [2.3. Installing packages](#23-installing-packages)
-	- [2.4. Freezing dependencies](#24-freezing-dependencies)
-	- [2.5. Limitations](#25-limitations)
-- [3. uv](#3-uv)
-	- [3.1. What is uv](#31-what-is-uv)
-	- [3.2. Installing uv](#32-installing-uv)
-	- [3.3. Managing Python versions](#33-managing-python-versions)
-	- [3.4. Projects and pyproject.toml](#34-projects-and-pyprojecttoml)
-	- [3.5. Adding and removing dependencies](#35-adding-and-removing-dependencies)
-	- [3.6. Lockfiles and reproducibility](#36-lockfiles-and-reproducibility)
-	- [3.7. Running code](#37-running-code)
-	- [3.8. Development dependencies](#38-development-dependencies)
-	- [3.9. Migrating from requirements.txt](#39-migrating-from-requirementstxt)
-	- [3.10. Running one-off tools](#310-running-one-off-tools)
-	- [3.11. Editor integration](#311-editor-integration)
-- [4. Other tools](#4-other-tools)
-	- [4.1. conda](#41-conda)
-	- [4.2. Choosing a tool](#42-choosing-a-tool)
-- [Glossary](#glossary)
-- [Bibliography](#bibliography)
-- [Licenses](#licenses)
+- [[#1. Introduction]]
+	- [[#1.1. The problem]]
+	- [[#1.2. Virtual environments]]
+	- [[#1.3. The Python packaging ecosystem]]
+	- [[#1.4. pip]]
+- [[#2. The standard toolchain: venv and pip]]
+	- [[#2.1. Creating a virtual environment]]
+	- [[#2.2. Activating and deactivating]]
+	- [[#2.3. Installing packages]]
+	- [[#2.4. Freezing dependencies]]
+	- [[#2.5. Limitations]]
+- [[#3. uv]]
+	- [[#3.1. What is uv]]
+	- [[#3.2. Installing uv]]
+	- [[#3.3. Managing Python versions]]
+	- [[#3.4. Projects and pyproject.toml]]
+	- [[#3.5. Adding and removing dependencies]]
+	- [[#3.6. Lockfiles and reproducibility]]
+	- [[#3.7. Running code]]
+	- [[#3.8. Development dependencies]]
+	- [[#3.9. Migrating from requirements.txt]]
+	- [[#3.10. Running one-off tools]]
+	- [[#3.11. Editor integration]]
+- [[#4. Other tools]]
+	- [[#4.1. conda]]
+	- [[#4.2. Choosing a tool]]
+- [[#Glossary]]
+- [[#Bibliography]]
+- [[#Licenses]]
 
 ## 1. Introduction
 
@@ -50,7 +49,7 @@ Installing everything **globally**, system-wide
 
 ---
 
-On Ubuntu 24.04 (the reference OS for this course, see [§1.6](python-basic-stuff-pt1.md#16-development-environment)), `pip` refuses to do this at all
+On Ubuntu 24.04 (the reference OS for this course, see [[basic-stuff-pt1#1.6. Development environment|§1.6]]), `pip` refuses to do this at all
 
 ```shell
 $ pip install requests
@@ -133,7 +132,7 @@ $ pip install requests
 
 ---
 
-On a system where Python is managed by the OS (see [§1.1](#11-the-problem)), this command fails outside a virtual environment: the next sections show how to create one.
+On a system where Python is managed by the OS (see [[#1.1. The problem|§1.1]]), this command fails outside a virtual environment: the next sections show how to create one.
 
 ## 2. The standard toolchain: venv and pip
 

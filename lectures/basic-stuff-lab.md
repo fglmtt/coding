@@ -1,38 +1,38 @@
-# Python: Basic stuff - Lab
+# Basic stuff - Lab
 
 ## Table of contents
 
-- [1. Get started](#1-get-started)
-	- [1.1. Assignment](#11-assignment)
-	- [1.2. Hints](#12-hints)
-		- [1.2.1. Run a Python program](#121-run-a-python-program)
-		- [1.2.2. Enable interactive mode](#122-enable-the-interactive-mode)
-- [2. Spelling bee](#2-spelling-bee)
-	- [2.1. Problem](#21-problem)
-		- [2.1.1. Assignment 1](#211-assignment-1)
-		- [2.1.2. Assignment 2](#212-assignment-2)
-		- [2.1.3. Assignment 3](#213-assignment-3)
-	- [2.2. Hints](#22-hints)
-		- [2.2.1. Let it fail](#221-let-it-fail)
-		- [2.2.2. Problem decomposition](#222-problem-decomposition)
-- [3. Text inspector](#3-text-inspector)
-	- [3.1. Problem](#31-problem)
-		- [3.1.1. Assignment 1](#311-assignment-1)
-		- [3.1.2. Assignment 2](#312-assignment-2)
-	- [3.2. Hints](#32-hints)
-		- [3.2.1. Reading and writing files](#321-reading-and-writing-files)
-- [4. Solutions](#4-solutions)
-- [Bibliography](#bibliography)
-- [Licenses](#licenses)
+- [[#1. Get started]]
+	- [[#1.1. Assignment]]
+	- [[#1.2. Hints]]
+		- [[#1.2.1. Run a Python program]]
+		- [[#1.2.2. Enable the interactive mode|1.2.2. Enable interactive mode]]
+- [[#2. Spelling bee]]
+	- [[#2.1. Problem]]
+		- [[#2.1.1. Assignment 1]]
+		- [[#2.1.2. Assignment 2]]
+		- [[#2.1.3. Assignment 3]]
+	- [[#2.2. Hints]]
+		- [[#2.2.1. Let it fail]]
+		- [[#2.2.2. Problem decomposition]]
+- [[#3. Text inspector]]
+	- [[#3.1. Problem]]
+		- [[#3.1.1. Assignment 1]]
+		- [[#3.1.2. Assignment 2]]
+	- [[#3.2. Hints]]
+		- [[#3.2.1. Reading and writing files]]
+- [[#4. Solutions]]
+- [[#Bibliography]]
+- [[#Licenses]]
 
 ## 1. Get started
 
 ### 1.1. Assignment
 
-1. [Set up the development environment](1-python-basic-stuff-pt1.md#16-development-environment)
+1. [[basic-stuff-pt1#1.6. Development environment|Set up the development environment]]
 2. Try out the examples provided in the previous lectures
-	1. [Python: Basic stuff - Pt. 1](1-python-basic-stuff-pt1.md)
-	2. [Python: Basic stuff - Pt. 2](2-python-basic-stuff-pt2.md)
+	1. [[basic-stuff-pt1|Basic stuff - Pt. 1]]
+	2. [[basic-stuff-pt2|Basic stuff - Pt. 2]]
 
 ### 1.2. Hints
 
@@ -52,7 +52,7 @@ $ python
 
 Depending on your system, you may have to use `python` or `python3`.
 
-## 2.  Spelling bee
+## 2. Spelling bee
 
 ### 2.1. Problem
 
@@ -62,7 +62,7 @@ Suppose the letters are ACDLORT, with R as the required letter. So "color" is an
 
 #### 2.1.1. Assignment 1
 
-Write a function called `check_word` that checks whether a given word is acceptable. Here's an outline of the function that includes [doctests](2-python-basic-stuff-pt2.md#16-doctests). Fill in the function and then check that all tests pass.
+Write a function called `check_word` that checks whether a given word is acceptable. Here's an outline of the function that includes [[basic-stuff-pt2#1.6. Doctests|doctests]]. Fill in the function and then check that all tests pass.
 
 ```python
 def check_word(word, available, required):
@@ -94,7 +94,7 @@ According to the rules
 - Longer words earn 1 point per letter
 - Each puzzle includes at least one “pangram” which uses every letter. These are worth 7 extra points!
 
-Write a function called `score_word`. Assume that the word is acceptable. Here’s an outline of the function with [doctests](2-python-basic-stuff-pt2.md#16-doctests).
+Write a function called `score_word`. Assume that the word is acceptable. Here’s an outline of the function with [[basic-stuff-pt2#1.6. Doctests|doctests]].
 
 ```python
 def score_word(word, available):
@@ -116,7 +116,7 @@ def score_word(word, available):
 
 #### 2.1.3. Assignment 3
 
-Search [this](../code/data/words.txt) word list for acceptable words. This search requires to [loop over a file](2-python-basic-stuff-pt2.md#13-looping-over-a-file). Print the score of each of them as well as the total score. Expected output
+Search [this](https://github.com/fglmtt/coding/blob/main/code/data/words.txt) word list for acceptable words. This search requires to [[basic-stuff-pt2#1.3. Looping over a file|loop over a file]]. Print the score of each of them as well as the total score. Expected output
 
 ```python
 accord 6
@@ -220,7 +220,7 @@ Total score 388
 #### 2.2.1. Let it fail
 
 1. Create the `spelling_bee.py` file
-2. Copy and paste the `check_word` (see [§2.1.1](#211-assignment-1)) and `word_score` (see [§2.1.2](#212-assignment-2)) functions
+2. Copy and paste the `check_word` (see [[#2.1.1. Assignment 1|§2.1.1]]) and `word_score` (see [[#2.1.2. Assignment 2|§2.1.2]]) functions
 3. Make sure doctests run when `spelling_bee` is executed as a script
 4. Run `spelling_bee.py`
 
@@ -324,14 +324,14 @@ def uses_only(word, available):
 ```
 
 `uses_all` and `uses_only` are **very** similar
-1. Check out how to [loop over a string](2-python-basic-stuff-pt2.md#12-looping-over-a-string)
-2. Make sure to lower case letters (see [this](2-python-basic-stuff-pt2.md#15-linear-search) example)
+1. Check out how to [[basic-stuff-pt2#1.2. Looping over a string|loop over a string]]
+2. Make sure to lower case letters (see [[basic-stuff-pt2#1.5. Linear search|this]] example)
 
 ## 3. Text inspector
 
 ### 3.1. Problem
 
-Let's inspect a book—The Strange Case of Dr. Jekyll and Mr. Hide by Robert Louis Stevenson. [This](../code/data/stevenson.txt) file contains the whole book.
+Let's inspect a book—The Strange Case of Dr. Jekyll and Mr. Hide by Robert Louis Stevenson. [This](https://github.com/fglmtt/coding/blob/main/code/data/stevenson.txt) file contains the whole book.
 
 #### 3.1.1. Assignment 1
 
@@ -343,7 +343,7 @@ and after (and included).
 
 `*** END OF THIS PROJECT GUTENBERG EBOOK THE STRANGE CASE OF DR. ***`.
 
-Here's an outline of the function that includes [doctests](2-python-basic-stuff-pt2.md#16-doctests). Fill in the function and then check that all tests pass.
+Here's an outline of the function that includes [[basic-stuff-pt2#1.6. Doctests|doctests]]. Fill in the function and then check that all tests pass.
 
 ```python
 def clean_book(source_filename, destination_filename):
@@ -361,7 +361,7 @@ def clean_book(source_filename, destination_filename):
 
 #### 3.1.2. Assignment 2
 
-Write a function called `count_unique_words` that counts the number of unique words in a file. Here's an outline of the function that includes [doctests](2-python-basic-stuff-pt2.md#16-doctests). Fill in the function and then check that all tests pass.
+Write a function called `count_unique_words` that counts the number of unique words in a file. Here's an outline of the function that includes [[basic-stuff-pt2#1.6. Doctests|doctests]]. Fill in the function and then check that all tests pass.
 
 ```python
 def count_unique_words(filename):
@@ -412,10 +412,10 @@ f2.close()
 
 ## 4. Solutions
 
-| Problem                 | Program                                        | Input                                       | Output                                                  |
-| ----------------------- | ---------------------------------------------- | ------------------------------------------- | ------------------------------------------------------- |
-| [§2](#2-spelling-bee)   | [spelling_bee.py](../code/spelling_bee.py)     | [words.txt](../code/data/words.txt)         | n/a                                                     |
-| [§3](#3-text-inspector) | [text_inspector.py](../code/text_inspector.py) | [stevenson.txt](../code/data/stevenson.txt) | [stevenson_clean.txt](../code/data/stevenson_clean.txt) |
+| Problem                    | Program                                                                                | Input                                                                               | Output                                                                                          |
+| -------------------------- | -------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| [[#2. Spelling bee\|§2]]   | [spelling_bee.py](https://github.com/fglmtt/coding/blob/main/code/spelling_bee.py)     | [words.txt](https://github.com/fglmtt/coding/blob/main/code/data/words.txt)         | n/a                                                                                             |
+| [[#3. Text inspector\|§3]] | [text_inspector.py](https://github.com/fglmtt/coding/blob/main/code/text_inspector.py) | [stevenson.txt](https://github.com/fglmtt/coding/blob/main/code/data/stevenson.txt) | [stevenson_clean.txt](https://github.com/fglmtt/coding/blob/main/code/data/stevenson_clean.txt) |
 
 ## Bibliography
 

@@ -1,44 +1,41 @@
-# Python: Advanced stuff
-
-### Filippo Poltronieri <filippo.poltronieri@unife.it>
-#### Slides: Mattia Fogli <mattia.fogli@unife.it>
+# Advanced stuff
 
 ## Table of contents
 
-- [1. Files](#1-files)
-	- [1.1. Filenames and paths](#11-filenames-and-paths)
-	- [1.2. F-strings](#12-f-strings)
-	- [1.3. Serializing and deserializing files](#13-serializing-and-deserializing-files)
-	- [1.4. Walking directories](#14-walking-directories)
-- [2. Classes](#2-classes)
-	- [2.1. Class definitions](#21-class-definitions)
-	- [2.2. Copying objects](#22-copying-objects)
-		- [2.2.1. Shallow copy v. deep copy](#221-shallow-copy-v-deep-copy)
-	- [2.3. Pure functions](#23-pure-functions)
-- [3. Methods](#3-methods)
-	- [3.1. Method definitions](#31-method-definitions)
-	- [3.2. Instance methods](#32-instance-methods)
-	- [3.3. Static methods](#33-static-methods)
-	- [3.4. Special methods](#34-special-methods)
-		- [3.4.1. Initializing objects](#341-initializing-objects)
-		- [3.4.2. Printing objects](#342-printing-objects)
-		- [3.4.3. Overloading operators](#343-overloading-operators)
-- [4. Inheritance](#4-inheritance)
-	- [4.1. Class variables](#41-class-variables)
-	- [4.2. Totally ordered set of objects](#42-totally-ordered-set-of-objects)
-	- [4.3. Delegation](#43-delegation)
-	- [4.4. Parents and children](#44-parents-and-children)
-		- [4.4.1. Polymorphism](#441-polymorphism)
-		- [4.4.2. Liskov substitution principle](#442-liskov-substitution-principle)
-- [5. Extras](#5-extras)
-	- [5.1. Sets](#51-sets)
-	- [5.2. Counter](#52-counter)
-	- [5.3. Defaultdict](#53-defaultdict)
-	- [5.4. Conditional expressions](#54-conditional-expressions)
-	- [5.5. List comprehensions](#55-list-comprehensions)
-- [Glossary](#glossary)
-- [Bibliography](#bibliography)
-- [Licenses](#licenses)
+- [[#1. Files]]
+	- [[#1.1. Filenames and paths]]
+	- [[#1.2. F-strings]]
+	- [[#1.3. Serializing and deserializing files]]
+	- [[#1.4. Walking directories]]
+- [[#2. Classes]]
+	- [[#2.1. Class definitions]]
+	- [[#2.2. Copying objects]]
+		- [[#2.2.1. Shallow copy v. deep copy]]
+	- [[#2.3. Pure functions]]
+- [[#3. Methods]]
+	- [[#3.1. Method definitions]]
+	- [[#3.2. Instance methods]]
+	- [[#3.3. Static methods]]
+	- [[#3.4. Special methods]]
+		- [[#3.4.1. Initializing objects]]
+		- [[#3.4.2. Printing objects]]
+		- [[#3.4.3. Overloading operators]]
+- [[#4. Inheritance]]
+	- [[#4.1. Class variables]]
+	- [[#4.2. Totally ordered set of objects]]
+	- [[#4.3. Delegation]]
+	- [[#4.4. Parents and children]]
+		- [[#4.4.1. Polymorphism]]
+		- [[#4.4.2. Liskov substitution principle]]
+- [[#5. Extras]]
+	- [[#5.1. Sets]]
+	- [[#5.2. Counter]]
+	- [[#5.3. Defaultdict]]
+	- [[#5.4. Conditional expressions]]
+	- [[#5.5. List comprehensions]]
+- [[#Glossary]]
+- [[#Bibliography]]
+- [[#Licenses]]
 
 ## 1. Files
 
@@ -201,7 +198,7 @@ Given that
 
 ### 1.4. Walking directories
 
-`walk.py`(see [here](../code/walk.py))
+`walk.py`(see [here](https://github.com/fglmtt/coding/blob/main/code/walk.py))
 
 ```python
 def walk(dirname):
@@ -312,7 +309,7 @@ As a rule of thumb
 
 The following is **not** idiomatic code and serves only as an example.
 
-`custom_time_v1.py` (see [here](../code/custom_time_v1.py))
+`custom_time_v1.py` (see [here](https://github.com/fglmtt/coding/blob/main/code/custom_time_v1.py))
 
 ```python
 import copy
@@ -526,7 +523,7 @@ Change the way operators and some functions work with an object.
 
 #### 3.4.1. Initializing objects
 
-`custom_time_v2.py` (see [here](../code/custom_time_v2.py), this is idiomatic code)
+`custom_time_v2.py` (see [here](https://github.com/fglmtt/coding/blob/main/code/custom_time_v2.py), this is idiomatic code)
 
 ```python
 class Time:
@@ -667,7 +664,7 @@ False
 
 Variables defined inside a class definition, but not inside any method.
 
-`poker.py` (see [here](../code/poker.py))
+`poker.py` (see [here](https://github.com/fglmtt/coding/blob/main/code/poker.py))
 
 ```python
 class Card:
@@ -789,7 +786,7 @@ class Card:
 
 A method passing responsibility to another one.
 
-`poker.py` (see [here](../code/poker.py))
+`poker.py` (see [here](https://github.com/fglmtt/coding/blob/main/code/poker.py))
 
 ```python
 import random
@@ -876,7 +873,7 @@ King of Diamonds
 
 Inheritance is the ability to define a new class that is a modified version of a previously defined class.
 
-`poker.py` (see [here](../code/poker.py))
+`poker.py` (see [here](https://github.com/fglmtt/coding/blob/main/code/poker.py))
 
 ```python
 class Hand(Deck):

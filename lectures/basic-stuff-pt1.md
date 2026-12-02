@@ -1,52 +1,49 @@
-# Python: Basic stuff - Pt. 1
-
-### Filippo Poltronieri <filippo.poltronieri@unife.it>
-#### Slides: Mattia Fogli <mattia.fogli@unife.it>
+# Basic stuff - Pt. 1
 
 ## Table of contents
 
-- [1. Introduction](#1-introduction)
-	- [1.1. Python](#11-python)
-	- [1.2. Object-oriented programming](#12-object-oriented-programming)
-	- [1.3. Static v. dynamic typing](#13-static-v-dynamic-typing)
-		- [1.3.1. Statically-typed languages](#131-statically-typed-languages)
-		- [1.3.2. Dynamically-typed languages](#132-dynamically-typed-languages)
-	- [1.4. Compilation v. interpretation](#14-compilation-v-interpretation)
-		- [1.4.1. Compilation](#141-compilation)
-		- [1.4.2. Interpretation](#142-interpretation)
-		- [1.4.3. Is CPython compiled or interpreted?](#143-is-cpython-compiled-or-interpreted)
-	- [1.5. Interactive mode](#15-interactive-mode)
-		- [1.5.1. Is CPython interactive?](#151-is-cpython-interactive)
-	- [1.6. Development environment](#16-development-environment)
-- [2. Types, values, and expressions](#2-types-values-and-expressions)
-	- [2.1. Arithmetic operators](#21-arithmetic-operators)
-	- [2.2. Types of numbers](#22-types-of-numbers)
-	- [2.3. Expressions](#23-expressions)
-	- [2.4. Strings](#24-strings)
-	- [2.5. Values and types](#25-values-and-types)
-- [3. Variables, statements, and modules](#3-variables-statements-and-modules)
-	- [3.1. Variables](#31-variables)
-	- [3.2. Variable names](#32-variable-names)
-	- [3.3. Modules](#33-modules)
-	- [3.4. Statements](#34-statements)
-	- [3.5. Errors](#35-errors)
-- [4. Functions](#4-functions)
-	- [4.1. Arguments](#41-arguments)
-	- [4.2. Function definitions](#42-function-definitions)
-	- [4.3. Parameters](#43-parameters)
-	- [4.4. Keyword arguments](#44-keyword-arguments)
-	- [4.5. Return values](#45-return-values)
-	- [4.6. Docstrings](#46-docstrings)
-	- [4.7. Tracebacks](#47-tracebacks)
-- [5. Conditionals](#5-conditionals)
-	- [5.1. Relational operators](#51-relational-operators)
-	- [5.2. Boolean expressions](#52-boolean-expressions)
-	- [5.3. Logical operators](#53-logical-operators)
-	- [5.4. Conditional statements](#54-conditional-statements)
-	- [5.5. Chained conditionals](#55-chained-conditionals)
-- [Glossary](#glossary)
-- [Bibliography](#bibliography)
-- [Licenses](#licenses)
+- [[#1. Introduction]]
+	- [[#1.1. Python]]
+	- [[#1.2. Object-oriented programming]]
+	- [[#1.3. Static v. dynamic typing]]
+		- [[#1.3.1. Statically-typed languages]]
+		- [[#1.3.2. Dynamically-typed languages]]
+	- [[#1.4. Compilation v. interpretation]]
+		- [[#1.4.1. Compilation]]
+		- [[#1.4.2. Interpretation]]
+		- [[#1.4.3. Is CPython compiled or interpreted?]]
+	- [[#1.5. Interactive mode]]
+		- [[#1.5.1. Is CPython interactive?]]
+	- [[#1.6. Development environment]]
+- [[#2. Types, values, and expressions]]
+	- [[#2.1. Arithmetic operators]]
+	- [[#2.2. Types of numbers]]
+	- [[#2.3. Expressions]]
+	- [[#2.4. Strings]]
+	- [[#2.5. Values and types]]
+- [[#3. Variables, statements, and modules]]
+	- [[#3.1. Variables]]
+	- [[#3.2. Variable names]]
+	- [[#3.3. Modules]]
+	- [[#3.4. Statements]]
+	- [[#3.5. Errors]]
+- [[#4. Functions]]
+	- [[#4.1. Arguments]]
+	- [[#4.2. Function definitions]]
+	- [[#4.3. Parameters]]
+	- [[#4.4. Keyword arguments]]
+	- [[#4.5. Return values]]
+	- [[#4.6. Docstrings]]
+	- [[#4.7. Tracebacks]]
+- [[#5. Conditionals]]
+	- [[#5.1. Relational operators]]
+	- [[#5.2. Boolean expressions]]
+	- [[#5.3. Logical operators]]
+	- [[#5.4. Conditional statements]]
+	- [[#5.5. Chained conditionals]]
+- [[#Glossary]]
+- [[#Bibliography]]
+- [[#Licenses]]
 
 ## 1. Introduction
 

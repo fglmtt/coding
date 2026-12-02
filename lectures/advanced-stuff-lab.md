@@ -1,41 +1,39 @@
-# Python: Advanced stuff - Lab
+# Advanced stuff - Lab
 
-### Filippo Poltronieri <filippo.poltronieri@unife.it>
-#### Slides: Mattia Fogli <mattia.fogli@unife.it>
 ## Table of contents
 
-- [1. Get started](#1-get-started)
-	- [1.1. Assignment](#11-assignment)
-	- [1.2. Hints](#12-hints)
-		- [1.2.1. Run a Python program](#121-run-a-python-program)
-		- [1.2.2. Enable interactive mode](#122-enable-the-interactive-mode)
-- [2. Duplicate finder](#2-duplicate-finder)
-	- [2.1. Problem](#21-problem)
-		- [2.1.1. Assignment 1](#211-assignment-1)
-		- [2.1.2. Assignment 2](#212-assignment-2)
-		- [2.1.3. Assignment 3](#213-assignment-3)
-	- [2.2. Hints](#22-hints)
-		- [2.2.1. Checking for equivalent files](#221-checking-for-equivalent-files)
-- [3. Date object](#3-date-object)
-	- [3.1. Problem](#31-problem)
-		- [3.1.1. Assignment 1](#311-assignment-1)
-		- [3.1.2. Assignment 2](#312-assignment-2)
-		- [3.1.3. Assignment 3](#313-assignment-3)
-- [4. Solutions](#4-solutions)
-- [Bibliography](#bibliography)
-- [Licenses](#licenses)
+- [[#1. Get started]]
+	- [[#1.1. Assignment]]
+	- [[#1.2. Hints]]
+		- [[#1.2.1. Run a Python program]]
+		- [[#1.2.2. Enable the interactive mode|1.2.2. Enable interactive mode]]
+- [[#2. Duplicate finder]]
+	- [[#2.1. Problem]]
+		- [[#2.1.1. Assignment 1]]
+		- [[#2.1.2. Assignment 2]]
+		- [[#2.1.3. Assignment 3]]
+	- [[#2.2. Hints]]
+		- [[#2.2.1. Checking for equivalent files]]
+- [[#3. Date object]]
+	- [[#3.1. Problem]]
+		- [[#3.1.1. Assignment 1]]
+		- [[#3.1.2. Assignment 2]]
+		- [[#3.1.3. Assignment 3]]
+- [[#4. Solutions]]
+- [[#Bibliography]]
+- [[#Licenses]]
 
 ## 1. Get started
 
 ### 1.1. Assignment
 
-1. [Set up the development environment](1-python-basic-stuff-pt1.md#16-development-environment)
+1. [[basic-stuff-pt1#1.6. Development environment|Set up the development environment]]
 2. Try out the examples provided in the previous lectures
-	1. [Python: Basic stuff - Pt. 1](1-python-basic-stuff-pt1.md)
-	2. [Python: Basic stuff - Pt. 2](2-python-basic-stuff-pt2.md)
-	3. [Python: Advanced stuff](4-python-advanced-stuff.md)
+	1. [[basic-stuff-pt1|Basic stuff - Pt. 1]]
+	2. [[basic-stuff-pt2|Basic stuff - Pt. 2]]
+	3. [[advanced-stuff|Advanced stuff]]
 3. Complete the previous assignments
-	1. [Python: Basic stuff - Lab](3-python-basic-stuff-lab.md)
+	1. [[basic-stuff-lab|Basic stuff - Lab]]
 
 ### 1.2. Hints
 
@@ -59,11 +57,11 @@ Depending on your system, you may have to use `python` or `python3`.
 
 ### 2.1. Problem
 
-In a large collection of files, there may be more than one copy of the same file, potentially stored in different directories or with different file names. The goal is to search for duplicates. Use [this](../code/data/photos) directory as an example.
+In a large collection of files, there may be more than one copy of the same file, potentially stored in different directories or with different file names. The goal is to search for duplicates. Use [this](https://github.com/fglmtt/coding/tree/main/code/data/photos) directory as an example.
 
 #### 2.1.1. Assignment 1
 
-Write a function called `is_image` that takes a path and a list of file extensions, and returns `True` if the path ends with one of the extensions in the list (check out the `str` method `endswith`). Here's an outline of the function that includes [doctests](2-python-basic-stuff-pt2.md#16-doctests). Fill in the function and then check that all tests pass.
+Write a function called `is_image` that takes a path and a list of file extensions, and returns `True` if the path ends with one of the extensions in the list (check out the `str` method `endswith`). Here's an outline of the function that includes [[basic-stuff-pt2#1.6. Doctests|doctests]]. Fill in the function and then check that all tests pass.
 
 ```python
 def is_image(path, extensions):
@@ -85,11 +83,11 @@ def is_image(path, extensions):
 
 #### 2.1.2. Assignment 2
 
-Write a function called `add_path` that takes as arguments a path and a `defaultdict` (see [here](4-python-advanced-stuff.md#53-defaultdict)) and return the updated `defaultdict`. `add_path` add the digest of the path as a key and append the path to a list as a value.
+Write a function called `add_path` that takes as arguments a path and a `defaultdict` (see [[advanced-stuff#5.3. Defaultdict|here]]) and return the updated `defaultdict`. `add_path` add the digest of the path as a key and append the path to a list as a value.
 
 Note that if two files contain the same data, they will have the same digest. If two files differ, they will almost always have different digests. A digest is the output of an hash function. Use `md5` for this purpose.
 
-Here's an outline of the function that includes [doctests](2-python-basic-stuff-pt2.md#16-doctests). Fill in the function and then check that all tests pass.
+Here's an outline of the function that includes [[basic-stuff-pt2#1.6. Doctests|doctests]]. Fill in the function and then check that all tests pass.
 
 ```python
 def add_path(path, d):
@@ -107,7 +105,7 @@ def add_path(path, d):
 
 #### 2.1.3. Assignment 3
 
-Write a version of `walk` (see [here](4-python-advanced-stuff.md#14-walking-directories))  called `walk_images` that takes a directory and walks through the files in [this](../code/data/photos) directory and its subdirectories. For each file, it should use `is_image` to check whether it's an image file and `add_path` to add it to the `defaultdict`. Here's an outline of the function.
+Write a version of `walk` (see [[advanced-stuff#1.4. Walking directories|here]])  called `walk_images` that takes a directory and walks through the files in [this](https://github.com/fglmtt/coding/tree/main/code/data/photos) directory and its subdirectories. For each file, it should use `is_image` to check whether it's an image file and `add_path` to add it to the `defaultdict`. Here's an outline of the function.
 
 ```python
 def walk_images(dirname, d):
@@ -168,15 +166,15 @@ Implement a `Date` class for dates in the format `yyyy-mm-dd`.
 
 #### 3.1.1. Assignment 1
 
-Write an `__init__` method (see [special methods](4-python-advanced-stuff.md#34-special-methods)) that takes `year`, `month`, and `day` as parameters and assigns the parameters to attributes. Use the interactive mode to create an object that represents June 22, 1933.
+Write an `__init__` method (see [[advanced-stuff#3.4. Special methods|special methods]]) that takes `year`, `month`, and `day` as parameters and assigns the parameters to attributes. Use the interactive mode to create an object that represents June 22, 1933.
 
 #### 3.1.2. Assignment 2
 
-Write `__str__` method (see [special methods](4-python-advanced-stuff.md#34-special-methods)) that uses an [f-string](4-python-advanced-stuff.md#12-f-strings) to format the attributes and returns the result. If you test it with the `Date` you created in [§3.1.1](#311-assignment-1), the result should be `1933-06-22`.
+Write `__str__` method (see [[advanced-stuff#3.4. Special methods|special methods]]) that uses an [[advanced-stuff#1.2. F-strings|f-string]] to format the attributes and returns the result. If you test it with the `Date` you created in [[#3.1.1. Assignment 1|§3.1.1]], the result should be `1933-06-22`.
 
 #### 3.1.3. Assignment 3
 
-Make `Date` objects [totally ordered](4-python-advanced-stuff.md#42-totally-ordered-set-of-objects). Check that
+Make `Date` objects [[advanced-stuff#4.2. Totally ordered set of objects|totally ordered]]. Check that
 1. `1933-06-22 > 1900-01-01`
 2. `1933-06-22 <= 2000-01-01`
 3. `1933-06-22 == 1933-06-22`
@@ -184,10 +182,10 @@ Make `Date` objects [totally ordered](4-python-advanced-stuff.md#42-totally-orde
 
 ## 4. Solutions
 
-| Problem                   | Program                                            | Input                         |
-| ------------------------- | -------------------------------------------------- | ----------------------------- |
-| [§2](#2-duplicate-finder) | [duplicate_finder.py](../code/duplicate_finder.py) | [photos](../code/data/photos) |
-| [§3](#3-date-object)      | [date.py](../code/date.py)                         | n/a                           |
+| Problem                      | Program                                                                                    | Input                                                                 |
+| ---------------------------- | ------------------------------------------------------------------------------------------ | --------------------------------------------------------------------- |
+| [[#2. Duplicate finder\|§2]] | [duplicate_finder.py](https://github.com/fglmtt/coding/blob/main/code/duplicate_finder.py) | [photos](https://github.com/fglmtt/coding/tree/main/code/data/photos) |
+| [[#3. Date object\|§3]]      | [date.py](https://github.com/fglmtt/coding/blob/main/code/date.py)                         | n/a                                                                   |
 
 ## Bibliography
 

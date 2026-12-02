@@ -1,45 +1,42 @@
-# Python: Basic stuff - Pt. 2
-
-### Filippo Poltronieri <filippo.poltronieri@unife.it>
-#### Slides: Mattia Fogli <mattia.fogli@unife.it>
+# Basic stuff - Pt. 2
 
 ## Table of contents
 
-- [1. Iteration](#1-iteration)
-	- [1.1. Loops](#11-loops)
-	- [1.2. Looping over a string](#12-looping-over-a-string)
-	- [1.3. Looping over a file](#13-looping-over-a-file)
-	- [1.4. Looping and counting](#14-looping-and-counting)
-	- [1.5. Linear search](#15-linear-search)
-	- [1.6. Doctests](#16-doctests)
-- [2. Strings](#2-strings)
-	- [2.1. Strings are sequences](#21-strings-are-sequences)
-	- [2.2. String slices](#22-string-slices)
-	- [2.3. Strings are immutable](#23-strings-are-immutable)
-	- [2.4. String methods](#24-string-methods)
-- [3. Lists](#3-lists)
-	- [3.1. Lists are sequences](#31-lists-are-sequences)
-	- [3.2. Lists are mutable](#32-lists-are-mutable)
-	- [3.3. List slices](#33-list-slices)
-	- [3.4. List operations](#34-list-operations)
-	- [3.5. List methods](#35-list-methods)
-	- [3.6. Lists and strings](#36-lists-and-strings)
-	- [3.7. Looping through a list](#37-looping-through-a-list)
-	- [3.8. Objects and values](#38-objects-and-values)
-	- [3.9. References and aliases](#39-references-and-aliases)
-- [4. Dictionaries](#4-dictionaries)
-	- [4.1. A dictionary is a mapping](#41-a-dictionary-is-a-mapping)
-	- [4.2. Key search is very fast](#42-key-search-is-very-fast)
-	- [4.3. Looping and dictionaries](#43-looping-and-dictionaries)
-- [5. Tuples](#5-tuples)
-	- [5.1. Tuples are like lists](#51-tuples-are-like-lists)
-	- [5.2. But tuples are immutable](#52-but-tuples-are-immutable)
-	- [5.3. Tuple assignment](#53-tuple-assignment)
-	- [5.4. Tuples as return values](#54-tuples-as-return-values)
-	- [5.5. Argument packing](#55-argument-packing)
-- [Glossary](#glossary)
-- [Bibliography](#bibliography)
-- [Licenses](#licenses)
+- [[#1. Iteration]]
+	- [[#1.1. Loops]]
+	- [[#1.2. Looping over a string]]
+	- [[#1.3. Looping over a file]]
+	- [[#1.4. Looping and counting]]
+	- [[#1.5. Linear search]]
+	- [[#1.6. Doctests]]
+- [[#2. Strings]]
+	- [[#2.1. Strings are sequences]]
+	- [[#2.2. String slices]]
+	- [[#2.3. Strings are immutable]]
+	- [[#2.4. String methods]]
+- [[#3. Lists]]
+	- [[#3.1. Lists are sequences]]
+	- [[#3.2. Lists are mutable]]
+	- [[#3.3. List slices]]
+	- [[#3.4. List operations]]
+	- [[#3.5. List methods]]
+	- [[#3.6. Lists and strings]]
+	- [[#3.7. Looping through a list]]
+	- [[#3.8. Objects and values]]
+	- [[#3.9. References and aliases]]
+- [[#4. Dictionaries]]
+	- [[#4.1. A dictionary is a mapping]]
+	- [[#4.2. Key search is very fast]]
+	- [[#4.3. Looping and dictionaries]]
+- [[#5. Tuples]]
+	- [[#5.1. Tuples are like lists]]
+	- [[#5.2. But tuples are immutable]]
+	- [[#5.3. Tuple assignment]]
+	- [[#5.4. Tuples as return values]]
+	- [[#5.5. Argument packing]]
+- [[#Glossary]]
+- [[#Bibliography]]
+- [[#Licenses]]
 
 ## 1. Iteration
 
@@ -82,7 +79,7 @@ for line in open("words.txt"):
 
 `for` loops over `words.txt` line by line
 - `open` returns a file object
-- `words.txt` is [this](../code/data/words.txt) file
+- `words.txt` is [this](https://github.com/fglmtt/coding/blob/main/code/data/words.txt) file
 
 ---
 
@@ -178,7 +175,7 @@ as `apple` does not use any of `xyz`.
 
 ---
 
-`uses_any.py` (see [here](../code/uses_any.py))
+`uses_any.py` (see [here](https://github.com/fglmtt/coding/blob/main/code/uses_any.py))
 
 ```python
 ## words.py
@@ -563,7 +560,7 @@ Dictionaries are implemented using hash tables
 - Significant memory overhead
 - Fast access regardless of the size (as long as it fits in memory)
 
-![Hash table](images/hash-table.svg)
+![[hash-table.svg]]
 
 [Wikipedia](https://en.wikipedia.org/wiki/Hash_table)
 
@@ -629,7 +626,7 @@ c 3
 ```
 
 > [!info] Exercise
-> Let's finish the last assignement [[python-basic-stuff-lab#3.1.2. Assignment 2]].
+> Let's finish the last assignement [[basic-stuff-lab#3.1.2. Assignment 2]].
 ## 5. Tuples
 
 ### 5.1. Tuples are like lists

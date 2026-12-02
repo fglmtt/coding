@@ -41,15 +41,15 @@ Recordings will be made available **after** the lectures.
 
 ### Lectures
 
-| #   | Title                                                                                         | Lab          |
-| --- | --------------------------------------------------------------------------------------------- | ------------ |
-| 1   | [[python-basic-stuff-pt1\|Python: Basic stuff - Pt. 1]]                                       |              |
-| 2   | [[python-basic-stuff-pt2\|Python: Basic stuff - Pt. 2]]                                       |              |
-| 3   | [[python-basic-stuff-lab\|Python: Basic stuff - Lab]]                                         | $\checkmark$ |
-| 4   | [[python-environments\|Python: Environments & Dependency Management]]                         |              |
-| 5   | [[python-environments-lab\|Python: Environments & Dependency Management - Lab]]               | $\checkmark$ |
-| 6   | [[python-advanced-stuff\|Python: Advanced stuff]]                                             |              |
-| 7   | [[python-advanced-stuff-lab\|Python: Advanced stuff - Lab]]                                   | $\checkmark$ |
+| #   | Title                                                                                        | Lab          |
+| --- | -------------------------------------------------------------------------------------------- | ------------ |
+| 1   | [[basic-stuff-pt1\|Basic stuff - Pt. 1]]                                                     |              |
+| 2   | [[basic-stuff-pt2\|Basic stuff - Pt. 2]]                                                     |              |
+| 3   | [[basic-stuff-lab\|Basic stuff - Lab]]                                                       | $\checkmark$ |
+| 4   | [[environments-and-dependency-management\|Environments and dependency management]]           |              |
+| 5   | [[environments-and-dependency-management-lab\|Environments and dependency management - Lab]] | $\checkmark$ |
+| 6   | [[advanced-stuff\|Advanced stuff]]                                                           |              |
+| 7   | [[advanced-stuff-lab\|Advanced stuff - Lab]]                                                 | $\checkmark$ |
 
 ## AI-assisted coding
 
@@ -90,6 +90,7 @@ Recordings will be made available **after** the lectures.
 
 ### Lectures
 
-| #   | Title                                            | Lab |
-| --- | ------------------------------------------------ | --- |
-| 1   | [[large-language-models\|Large language models]] |     |
+| #   | Title                                                | Lab |
+| --- | ---------------------------------------------------- | --- |
+| 1   | [[large-language-models\|Large language models]]     |     |
+| 2   | [[programming-differently\|Programming, differently]] |     |
