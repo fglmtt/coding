@@ -94,3 +94,4 @@ Recordings will be made available **after** the lectures.
 | --- | ---------------------------------------------------- | --- |
 | 1   | [[large-language-models\|Large language models]]     |     |
 | 2   | [[programming-differently\|Programming, differently]] |     |
+| 3   | From prompts to agents                               |     |
