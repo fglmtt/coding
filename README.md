@@ -90,8 +90,8 @@ Recordings will be made available **after** the lectures.
 
 ### Lectures
 
-| #   | Title                                                | Lab |
-| --- | ---------------------------------------------------- | --- |
-| 1   | [[large-language-models\|Large language models]]     |     |
+| #   | Title                                                 | Lab |
+| --- | ----------------------------------------------------- | --- |
+| 1   | [[large-language-models\|Large language models]]      |     |
 | 2   | [[programming-differently\|Programming, differently]] |     |
-| 3   | From prompts to agents                               |     |
+| 3   | [[from-prompts-to-agents\|From prompts to agents]]    |     |
